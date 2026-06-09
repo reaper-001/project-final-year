@@ -1,0 +1,7 @@
+npx http-server 
+
+Manually change the address in the URL bar at the very top. Delete 127.0.0.1:8080 and type this instead:
+
+Plaintext;;;;;;;;
+
+localhost:8080
