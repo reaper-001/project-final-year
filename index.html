@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Advanced Face Analytics Platform</title>
+  <title>Face Emotion Detection System</title>
   
   <link rel="stylesheet" href="style.css">
   
@@ -14,15 +14,12 @@
 <body>
 
   <a href="#" id="name"><h2>Face Emotion Detection System</h2></a>
-  <div class="subtitle">Deep Learning Facial Attribute Telemetry Node</div>
-  
-  <div id="envNode">📡 NODE LOC: SYSTEM COLD STARTING // STANDBY FOR INITIALIZATION...</div>
+  <div class="subtitle">Real-Time Facial Attribute Analysis Node</div>
 
   <div class="dashboard-controls">
     <input type="file" id="uploadBtn" accept="image/*">
-    <button id="startCamBtn">Launch Sensors</button>
-    <button id="stopCamBtn">Terminate</button>
-    <button id="generateResultBtn">Generate Result</button>
+    <button id="startCamBtn">Start Camera</button>
+    <button id="stopCamBtn">Stop Camera</button>
   </div>
 
   <div class="dashboard-grid">
@@ -33,14 +30,16 @@
     </div>
 
     <div class="analytics-panel">
-      <div class="panel-header">REAL-TIME TELEMETRY STREAM</div>
-      <div id="result">> CONFIG: Model pipeline initializing...</div>
+      <div class="panel-header">System Output Log</div>
+      <div id="result">> Initialize models to begin scanning...</div>
       
       <div class="chart-container">
         <canvas id="emotionChart"></canvas>
       </div>
     </div>
   </div>
+
+  <audio id="systemAudio" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
 
 </body>
 </html>
